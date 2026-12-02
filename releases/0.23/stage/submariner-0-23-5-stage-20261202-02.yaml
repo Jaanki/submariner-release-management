@@ -73,8 +73,6 @@ spec:
             source: issues.redhat.com
           - id: ACM-51812
             source: issues.redhat.com
-          - id: ACM-43037
-            source: issues.redhat.com
       cves:
         # CVE-2026-66784 (7 issues)
         - key: CVE-2026-66784
